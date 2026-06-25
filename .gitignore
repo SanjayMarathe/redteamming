@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# venv / uv
+.venv/
+uv.lock
+
+# env / secrets
+.env
+
+# test / tooling
+.pytest_cache/
+.coverage
+htmlcov/
+
+# uAgents local state
+*.json
+!config/*.json
+agent*.db
+
+# OS
+.DS_Store
